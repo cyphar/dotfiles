@@ -28,3 +28,7 @@ fi
 export GTK_IM_MODULE=fcitx
 export XMODIFIERS=@im=fcitx
 export QT_IM_MODULE=fcitx
+
+# LLM harnesses need to be told very explicitly to not send telemetry.
+export DISABLE_TELEMETRY=1
+export DO_NOT_TRACK=1
